@@ -25,7 +25,8 @@ body{overflow-wrap:anywhere;margin:0;background:var(--navy);color:var(--white);f
 h1,h2,button,.sig,.name,.count,.id{font-family:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
 h1,h2,p{margin:0}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-header.wrap{padding-top:56px;padding-bottom:32px;text-align:center}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:8px;color:var(--white);font-weight:600;font-size:16px;text-underline-offset:4px}
+header.wrap{padding-top:32px;padding-bottom:32px;text-align:center}
 h1{font-size:clamp(38px,6vw,76px);font-weight:800;line-height:1.02;letter-spacing:-.045em;text-wrap:balance}
 .lead{max-width:58ch;margin:20px auto 20px;color:var(--soft);font-size:18px}
 button,.file,select{min-height:44px;padding:8px 18px;border-radius:999px;font-size:16px;font-weight:700;cursor:pointer;border:1px solid var(--white);background:transparent;color:var(--white)}
@@ -66,10 +67,11 @@ footer{padding:32px 0 48px}
 .sig{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:var(--orange);color:var(--near-black);font-weight:800}
 .name{font-weight:700;font-size:18px}
 [hidden]{display:none!important}
-@media(max-width:760px){.wrap{padding:0 16px}header.wrap{padding-top:36px}.lists,.about .wrap{grid-template-columns:minmax(0,1fr)}.card{padding:18px 16px}textarea{height:170px}.names{display:none}.line{grid-template-columns:repeat(2,minmax(0,1fr))}.val::before{content:attr(data-list);display:block;font-size:14px;font-weight:400;color:var(--slate)}}
+@media(max-width:760px){.wrap{padding:0 16px}header.wrap{padding-top:16px}.lists,.about .wrap{grid-template-columns:minmax(0,1fr)}.card{padding:18px 16px}textarea{height:170px}.names{display:none}.line{grid-template-columns:repeat(2,minmax(0,1fr))}.val::before{content:attr(data-list);display:block;font-size:14px;font-weight:400;color:var(--slate)}}
 </style>
 </head>
 <body>
+<nav class="wrap" aria-label="Back"><a class="back" href="https://starkindus3s.github.io/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>Back to all demos</a></nav>
 <header class="wrap">
   <h1>Two lists in. Only the mismatches out.</h1>
   <p class="lead">Paste both lists with their headings in row 1, or open two CSV files. Your lists stay on this page. Nothing is sent anywhere, and there's no AI.</p>
